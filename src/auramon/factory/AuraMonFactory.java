@@ -1,4 +1,4 @@
-package auramon;
+package auramon.factory;
 
 import auramon.aumon.AuraMon;
 import auramon.aumon.misto.Aerojoule;

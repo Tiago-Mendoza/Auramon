@@ -1,4 +1,4 @@
-package auramon;
+package auramon.jogador;
 
 import auramon.aumon.AuraMon;
 import auramon.enums.Alimento;

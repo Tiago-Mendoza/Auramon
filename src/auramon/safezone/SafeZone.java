@@ -1,8 +1,8 @@
-package auramon;
+package auramon.safezone;
 
 import auramon.aumon.AuraMon;
 import auramon.enums.Alimento;
-import auramon.Jogador;
+import auramon.jogador.Jogador;
 
 public class SafeZone {
 

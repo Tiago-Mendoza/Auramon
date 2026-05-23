@@ -1,9 +1,13 @@
-package auramon;
+package auramon.controller;
 
 import auramon.aumon.AuraMon;
 import auramon.enums.Alimento;
 import auramon.enums.EspecieAuraMon;
 import auramon.enums.Guilda;
+import auramon.factory.AuraMonFactory;
+import auramon.jogador.Jogador;
+import auramon.safezone.SafeZone;
+import auramon.service.BatalhaService;
 
 import java.util.ArrayList;
 import java.util.InputMismatchException;

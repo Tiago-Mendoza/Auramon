@@ -1,7 +1,7 @@
-package auramon;
+package auramon.service;
 
 import auramon.aumon.AuraMon;
-import auramon.Jogador;
+import auramon.jogador.Jogador;
 
 import java.util.Random;
 
