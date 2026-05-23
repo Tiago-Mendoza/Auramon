@@ -6,6 +6,13 @@
       "name": "Main",
       "request": "launch",
       "mainClass": "auramon.Main",
+      "projectName": "auramon_aaba3d5f"
+    },
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "auramon.Main",
       "projectName": "tokyo_de4beef4"
     },
     {
