@@ -1,4 +1,4 @@
-package com.auramon.model.enums;
+package auramon.enums;
 
 public enum TipoElemento {
     FOGO("Fogo"),

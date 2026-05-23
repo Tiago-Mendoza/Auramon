@@ -1,6 +1,4 @@
-package com.auramon;
-
-import com.auramon.controller.GameController;
+package auramon;
 
 public class Main {
 

@@ -1,4 +1,4 @@
-package com.auramon.model.enums;
+package auramon.enums;
 
 public enum Alimento {
     BAGA_AURIFERA("Baga Aurífera", 25, 0, 0, 10),

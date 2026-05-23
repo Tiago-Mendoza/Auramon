@@ -1,12 +1,12 @@
-package com.auramon.model.safezone;
+package auramon;
 
-import com.auramon.model.aumon.AuraMon;
-import com.auramon.model.enums.Alimento;
-import com.auramon.model.player.Jogador;
+import auramon.aumon.AuraMon;
+import auramon.enums.Alimento;
+import auramon.Jogador;
 
 public class SafeZone {
 
-    public static final String NOME = "Safe Zone Prismática";
+    public static String NOME = "Safe Zone Prismatica";
 
     public String curarCompletamente(AuraMon auraMon) {
         auraMon.curarCompletamente();
@@ -15,10 +15,11 @@ public class SafeZone {
 
     public String alimentar(Jogador jogador, AuraMon auraMon, Alimento alimento) {
         if (!jogador.consumirAlimento(alimento)) {
-            return "Você não possui " + alimento.getNome() + " no estoque.";
+            return "Voce nao possui " + alimento.getNome() + " no estoque.";
         }
 
         auraMon.curarHp(alimento.getBonusHp());
+
         if (alimento.getBonusNivel() > 0) {
             auraMon.aumentarNivel(alimento.getBonusNivel());
         }
@@ -30,19 +31,15 @@ public class SafeZone {
         }
 
         int bonusGuilda = jogador.calcularBonusGuilda(auraMon);
+        String msgBonus = "";
         if (bonusGuilda > 0) {
             auraMon.aumentarForca(bonusGuilda / 2);
+            msgBonus = " | Bonus de guilda aplicado!";
         }
 
-        return String.format(
-                "%s consumiu %s! (+%d HP, +%d Nv, +%d Força, +%d Estamina)%s",
-                auraMon.getNomeExibicao(),
-                alimento.getNome(),
-                alimento.getBonusHp(),
-                alimento.getBonusNivel(),
-                alimento.getBonusForca(),
-                alimento.getBonusEstamina(),
-                bonusGuilda > 0 ? " | Bônus de guilda aplicado!" : ""
-        );
+        return auraMon.getNomeExibicao() + " consumiu " + alimento.getNome() + "! (+"
+                + alimento.getBonusHp() + " HP, +" + alimento.getBonusNivel() + " Nv, +"
+                + alimento.getBonusForca() + " Forca, +" + alimento.getBonusEstamina()
+                + " Estamina)" + msgBonus;
     }
 }

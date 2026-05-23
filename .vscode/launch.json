@@ -1,0 +1,19 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "Main",
+      "request": "launch",
+      "mainClass": "auramon.Main",
+      "projectName": "tokyo_de4beef4"
+    },
+    {
+      "type": "java",
+      "name": "AuraMon",
+      "request": "launch",
+      "mainClass": "auramon.Main",
+      "projectName": "tokyo"
+    }
+  ]
+}

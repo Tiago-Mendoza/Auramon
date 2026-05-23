@@ -27,8 +27,8 @@ No mundo de AuraMon, treinadores canalizam energia elemental em parceiros único
 
 ```powershell
 cd "caminho\para\tokyo"
-javac -encoding UTF-8 -d bin (Get-ChildItem -Recurse src\com\auramon\*.java).FullName
-java -Dfile.encoding=UTF-8 -cp bin com.auramon.Main
+javac -encoding UTF-8 -d bin (Get-ChildItem -Recurse src\auramon\*.java).FullName
+java -Dfile.encoding=UTF-8 -cp bin auramon.Main
 ```
 
 ### Cursor / VS Code
@@ -88,14 +88,13 @@ Estoque inicial: 2 unidades de cada alimento e 3 Poções Rápidas para batalha.
 |----------|----------------|
 | Encapsulamento | `AuraMon`, `Jogador` — atributos privados e métodos de acesso |
 | Herança | Subclasses `Brasar`, `Ignitrex`, etc. estendem `AuraMon` |
-| Polimorfismo | `getAtaquePrincipal()`, `receberDano()`, interface `Ataque` |
+| Polimorfismo | `atacar()`, `receberDano()` nas subclasses |
 | Classe abstrata | `AuraMon` |
-| Interface | `Ataque` |
 | `enum` | `Guilda`, `TipoElemento`, `Alimento`, `EspecieAuraMon` |
 | Factory | `AuraMonFactory` |
-| `static` / `final` | Constantes e utilitários (`ConsoleUtil`, factory) |
-| `equals` / `hashCode` | `AuraMon` (identificador único por instância) |
-| Collections | `List` (time), `Map` (inventário), `EnumSet` (tipos) |
+| `static` | `AuraMonFactory`, contador de id em `AuraMon` |
+| `equals` / `hashCode` | `AuraMon` (por id numerico) |
+| Collections | `ArrayList` (time), `HashMap` (inventario) |
 
 ---
 
