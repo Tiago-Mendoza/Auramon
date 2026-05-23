@@ -20,21 +20,6 @@ No mundo de AuraMon, treinadores canalizam energia elemental em parceiros único
 4. **Vitória** — o AuraMon derrotado é curado e entra no seu time (máx. 6).
 5. **Safe Zone** — cura total e alimentação com itens que aumentam atributos.
 
----
-
-
-### Opção 2 — Manual
-
-```powershell
-cd "caminho\para\tokyo"
-javac -encoding UTF-8 -d bin (Get-ChildItem -Recurse src\auramon\*.java).FullName
-java -Dfile.encoding=UTF-8 -cp bin auramon.Main
-```
-
-### Cursor / VS Code
-
-1. Abra a pasta `tokyo` como projeto.
-2. Execute `Main.java` (F5) com a configuração **AuraMon**, ou use o terminal com `run.bat`.
 
 ---
 
